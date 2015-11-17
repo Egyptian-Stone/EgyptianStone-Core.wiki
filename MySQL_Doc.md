@@ -1,0 +1,1 @@
+## This is a stub, this is going to be where the MySQL documentation goes, I don't feel like doing it right now though.
