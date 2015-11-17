@@ -4,5 +4,5 @@
 
 [[List of Problem Types|ProblemTypes]]  
 [[User File Format|UserFileDoc]]  
-[[Lesson File Format|LessonDoc]]
-[[MySQL Documentation|MySQL_Doc]]
+[[Lesson File Format|LessonDoc]]  
+[[MySQL Documentation|MySQL_Doc]]  
